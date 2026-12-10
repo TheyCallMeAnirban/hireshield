@@ -1,0 +1,17 @@
+# Local AI skill runtime & cache files
+.agent/
+.agents/
+.impeccable/hook.cache.json
+.impeccable/mocks/
+
+# Dependencies, build outputs & caches
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
