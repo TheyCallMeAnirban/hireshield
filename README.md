@@ -551,10 +551,4 @@ Items below are **planned / not yet implemented** in the current codebase:
 
 ---
 
-## 18. Contributors
-
-- **Anirban Goswami** ([@TheyCallMeAnirban](https://github.com/TheyCallMeAnirban)) — Repository author, Chrome extension UI/architecture, local FastAPI integration, and model evaluation setup.
-
----
-
 *HireShield AI provides probabilistic classification scores and publicly visible webpage clues to assist independent human review—never treat automated scores as definitive legal proof of fraud or employer legitimacy.*
